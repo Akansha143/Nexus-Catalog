@@ -107,7 +107,7 @@ export default function Navbar({ onBack, showBack, currentCategory }) {
             </span>
           ) : (
             <div className="navbar__nav-links">
-              {["Cars", "Bikes", "Phones", "Computers"].map((cat) => (
+              {["Cars", "Phones", "Computers", "Bikes"].map((cat) => (
                 <button
                   key={cat}
                   className="navbar__nav-link"
